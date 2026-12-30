@@ -1,0 +1,38 @@
+{
+ "frequency": [
+  "10S",
+  "10T",
+  "15T",
+  "5T",
+  "A-DEC",
+  "D",
+  "H",
+  "M",
+  "Q-DEC",
+  "W-FRI",
+  "W-SUN",
+  "W-THU",
+  "W-TUE",
+  "W-WED"
+ ],
+ "term": [
+  "long",
+  "medium",
+  "short"
+ ],
+ "domain": [
+  "Econ/Fin",
+  "Energy",
+  "Healthcare",
+  "Nature",
+  "Sales",
+  "Transport",
+  "Web/CloudOps"
+ ],
+ "demand_class": [
+  "erratic",
+  "intermittent",
+  "lumpy",
+  "smooth"
+ ]
+}

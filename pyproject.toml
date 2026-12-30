@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cats-forecasting"
+version = "0.1.0"
+description = "CATS: choose among time series foundation models before running any of them"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10,<3.13"
+keywords = ["time series", "forecasting", "foundation models", "model selection", "meta-learning"]
+dependencies = [
+  "huggingface_hub",
+  "numba>=0.60",
+  "numpy>=1.26",
+  "optuna>=3.6",
+  "pandas>=2.2,<3",
+  "pyarrow>=15",
+  "pycatch22>=0.4.5",
+  "pyyaml",
+  "scikit-learn>=1.4",
+  "scipy>=1.11",
+  "statsmodels>=0.14",
+  "supersmoother>=0.4",
+  "tsfeatures==0.4.5",
+  "tsfresh>=0.20.3",
+  "xgboost>=2.1",
+]
+
+[project.optional-dependencies]
+experiments = ["ipykernel", "jupyterlab", "matplotlib>=3.8", "nbclient", "nbformat"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+cats = "cats.cli:main"
+
+[project.urls]
+Repository = "https://github.com/bilelBenziane/cats-forecasting"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cats"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"configs" = "cats/configs"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: runs a notebook on the demo data"]
+filterwarnings = ["ignore"]
