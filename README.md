@@ -259,7 +259,7 @@ pytest                   # also runs the 11 notebooks on the demo data
 ## Contributors
 
 - [Bilel Abderrahmane Benziane](https://github.com/bilelBenziane)
-- Xavier Schepler
+- [Xavier Schepler](https://github.com/xavierXV3)
 
 ## Citation
 
