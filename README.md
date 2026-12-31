@@ -13,7 +13,7 @@ Code of **CATS** (Cost-Aware Time-series Selector). CATS looks at the characteri
 
 MASE and CRPS are relative to seasonal naive (lower is better). Model runs are per test window; TimeRouter also runs its four models on the window before. The candidates are Chronos-2, PatchTST-FM, Sundial and FlowState. The full comparison is Table 1 of the paper.
 
-**Contents:** [Install](#install) · [Try it in two minutes](#try-it-in-two-minutes) · [Commands](#commands) · [Full run](#full-run-from-the-data-to-the-scores) · [Use it on your own series](#use-it-on-your-own-series) · [Reproduce the paper](#reproduce-the-paper) · [Python](#use-it-from-python) · [Citation](#citation)
+**Contents:** [Install](#install) · [Try it in two minutes](#try-it-in-two-minutes) · [Commands](#commands) · [Full run](#full-run-from-the-data-to-the-scores) · [Use it on your own series](#use-it-on-your-own-series) · [Reproduce the paper](#reproduce-the-paper) · [Python](#use-it-from-python) · [Contributors](#contributors) · [Citation](#citation)
 
 ## Install
 
@@ -255,6 +255,11 @@ data/ forecasts/ results/   your files (ignored by git)
 pytest -m "not slow"     # unit tests
 pytest                   # also runs the 11 notebooks on the demo data
 ```
+
+## Contributors
+
+- [Bilel Abderrahmane Benziane](https://github.com/bilelBenziane)
+- Xavier Schepler
 
 ## Citation
 
